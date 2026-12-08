@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mirano's Tech | Laptop Catalog &amp; Inquiries</title>
+  <meta
+    name="description"
+    content="Browse available laptops at Mirano's Tech, filter by brand or model, check pricing, and inquire directly on WhatsApp."
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-mark" aria-label="Mirano's Tech Home">
+        <img src="images/logo.jpg" alt="Mirano's Tech logo" class="brand-logo" />
+        <span class="brand-text">
+          <span class="brand-name">Mirano's Tech</span>
+          <span class="brand-tagline">Laptops &amp; Tech Catalog</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="#catalog">Laptops</a>
+        <a href="#info">Policies</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Mirano's Tech Inventory</span>
+          <h1>Quality Laptops Ready for Work, School &amp; Everyday Use</h1>
+          <p class="hero-description">
+            Explore our current laptop stock with photo and video previews, filter by brand or
+            search by model and specs, and chat directly on WhatsApp for availability or pricing.
+          </p>
+          <div class="hero-actions">
+            <a href="#catalog" class="btn btn-primary">Browse Laptops</a>
+            <a
+              id="hero-whatsapp-btn"
+              href="https://wa.me/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              Chat with Store on WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Store Highlights">
+          <h2>Why Shop With Mirano's Tech</h2>
+          <ul class="hero-highlights">
+            <li><strong>Direct WhatsApp Inquiries:</strong> Fast responses on stock, deals, and unpriced units.</li>
+            <li><strong>Real Media Previews:</strong> Inspect photos and walk-through videos before reaching out.</li>
+            <li><strong>Easy Search &amp; Filtering:</strong> Filter by HP, Dell, or Lenovo or search keywords directly.</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="catalog" class="catalog-section" aria-labelledby="catalog-heading">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">Current Stock</span>
+            <h2 id="catalog-heading">Available Laptops</h2>
+          </div>
+          <p id="catalog-count" class="catalog-count" aria-live="polite">Loading laptops...</p>
+        </div>
+
+        <div class="controls-bar">
+          <div class="filter-group" role="group" aria-label="Filter laptops by brand">
+            <button type="button" class="filter-btn is-active" data-filter="all">All (12)</button>
+            <button type="button" class="filter-btn" data-filter="hp">HP</button>
+            <button type="button" class="filter-btn" data-filter="dell">Dell</button>
+            <button type="button" class="filter-btn" data-filter="lenovo">Lenovo</button>
+          </div>
+
+          <div class="search-wrap">
+            <label for="search-input" class="sr-only">Search laptops by model or specs</label>
+            <input
+              id="search-input"
+              type="search"
+              placeholder="Search model, brand, specs, or note..."
+              autocomplete="off"
+            />
+          </div>
+        </div>
+
+        <div id="catalog-grid" class="catalog-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="info" class="info-section" aria-labelledby="info-heading">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">Store Details</span>
+            <h2 id="info-heading">Buying &amp; Inquiry Info</h2>
+          </div>
+        </div>
+
+        <div class="info-grid">
+          <article class="info-card">
+            <h3>How Pricing Works</h3>
+            <p>
+              Listed prices reflect current store pricing, including any active flashsale adjustment.
+              Units marked <strong>Contact for Price</strong> open a WhatsApp message straight to the
+              store for a quote and current availability.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <h3>How to Reserve or Ask Questions</h3>
+            <p>
+              Tap <strong>Inquire on WhatsApp</strong> or <strong>Contact for Price</strong> on any
+              laptop card to send a pre-filled message with the exact model straight to Mirano's
+              Tech.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="info-section" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">Common Questions</span>
+            <h2 id="faq-heading">Frequently Asked Questions</h2>
+          </div>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Why do some laptops say "Contact for Price"?</summary>
+            <p>
+              Prices on select or newly arrived units can depend on configuration or current stock
+              updates. Tapping the button lets you message the store directly for the latest price.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Can I watch the laptop videos before messaging?</summary>
+            <p>
+              Yes. Video listings include built-in controls so you can play, pause, and inspect the
+              unit right on the page before starting a WhatsApp chat.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Are prices negotiable?</summary>
+            <p>
+              Select units note when pricing is slightly negotiable. You can confirm final terms
+              directly with the store on WhatsApp.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <img src="images/logo.jpg" alt="Mirano's Tech logo" class="footer-logo" />
+          <div>
+            <strong>Mirano's Tech</strong>
+            <p>Laptops, tech accessories &amp; customer inquiries via WhatsApp.</p>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <a href="#top">Top</a>
+          <a href="#catalog">Catalog</a>
+          <a href="#faq">FAQ</a>
+        </div>
+      </div>
+
+      <div class="dev-credit-bar">
+        <span class="dev-credit-text">
+          Website built by <strong>MYSTIC TECH</strong> — Want a website built for your business,
+          school, church, or brand? Reach out on <strong>0556840932</strong>.
+        </span>
+
+        <div class="dev-credit-actions">
+          <a
+            id="mystic-whatsapp-link"
+            href="https://wa.me/233556840932"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="dev-link"
+          >
+            WhatsApp (0556840932)
+          </a>
+          <span class="dev-divider" aria-hidden="true">|</span>
+          <a href="tel:+233556840932" class="dev-link">Call 0556840932</a>
+          <span class="dev-divider" aria-hidden="true">|</span>
+          <button type="button" id="copy-dev-phone" class="dev-copy-btn">Copy Number</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

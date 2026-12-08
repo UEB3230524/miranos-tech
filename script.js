@@ -167,6 +167,45 @@ const LAPTOP_CATALOG = [
     conditionNote: "14-inch EliteBook ready for daily tasks.",
     mediaType: "image",
     mediaSrc: "images/hp-elitebook-745-g6.jpeg"
+  },
+  {
+    id: "samsung-galaxy-a07-128gb",
+    brand: "samsung",
+    brandLabel: "Samsung",
+    model: "Samsung Galaxy A07",
+    specs: "Brand New • 128GB Storage • 6.7\" 90Hz • 50MP Camera • 5000mAh",
+    basePriceGhs: 1599,
+    isFlashsale: false,
+    negotiableNote: "",
+    conditionNote: "Brand new 128GB unit.",
+    mediaType: "image",
+    mediaSrc: "images/a07.jpeg"
+  },
+  {
+    id: "samsung-galaxy-a16-128gb",
+    brand: "samsung",
+    brandLabel: "Samsung",
+    model: "Samsung Galaxy A16",
+    specs: "Brand New • 128GB Storage • 6.7\" Super AMOLED 90Hz • 50MP • 5000mAh",
+    basePriceGhs: 1870,
+    isFlashsale: false,
+    negotiableNote: "",
+    conditionNote: "Brand new 128GB unit.",
+    mediaType: "image",
+    mediaSrc: "images/a16.jpeg"
+  },
+  {
+    id: "samsung-galaxy-a17-128gb",
+    brand: "samsung",
+    brandLabel: "Samsung",
+    model: "Samsung Galaxy A17",
+    specs: "Brand New • 128GB Storage • 6.7\" Super AMOLED 90Hz • 50MP OIS • 5000mAh",
+    basePriceGhs: 1950,
+    isFlashsale: false,
+    negotiableNote: "",
+    conditionNote: "Brand new 128GB unit.",
+    mediaType: "image",
+    mediaSrc: "images/a17.jpeg"
   }
 ];
 
